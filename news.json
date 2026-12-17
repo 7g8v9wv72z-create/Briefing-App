@@ -1,89 +1,89 @@
 {
-  "generatedAt": "2026-12-16T15:32:49.188Z",
+  "generatedAt": "2026-12-17T11:10:13.169Z",
   "world": [
     {
-      "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
-      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden."
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen."
+    },
+    {
+      "title": "Ohne Haushalt geht's ganz schnell beim EU-Gipfel in Brüssel",
+      "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro."
+    },
+    {
+      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
+      "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar."
+    },
+    {
+      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
+      "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier."
+    },
+    {
+      "title": "UN-Sicherheitsrat uneinig über Guterres-Nachfolge",
+      "text": "Der Sicherheitsrat der Vereinten Nationen gilt in den großen Konflikten als blockiert. Auch auf die Nachfolge für den UN-Spitzenposten kann sich das Gremium weiterhin nicht einigen."
     },
     {
       "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
       "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen."
-    },
-    {
-      "title": "Zahl der Todesopfer nach Explosion in indischer Kohlemine steigt",
-      "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut."
-    },
-    {
-      "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
-      "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger."
-    },
-    {
-      "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
-      "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack."
-    },
-    {
-      "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
-      "text": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss."
     }
   ],
   "economy": [
     {
-      "title": "Wie deutsche Firmen vom Freihandel mit Indien profitieren",
-      "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt."
+      "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
+      "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023."
     },
     {
-      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "text": "Jahrelang wurde verhandelt, im Januar stand die Einigung, nun folgt die Unterschrift: Die EU und Indien unterzeichnen ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?"
+      "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
+      "text": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger."
     },
     {
-      "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-      "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst."
+      "title": "Datenschutz-Verstöße: Google muss 400 Millionen Euro Strafe zahlen",
+      "text": "Der US-Techkonzern Google ist zu einer Millionenstrafe wegen Verstoßes gegen EU-Recht verurteilt worden. Grund sind Datenschutzverstöße bei der Verarbeitung von Standortdaten der Google-Nutzer."
     }
   ],
   "automotive": [
     {
-      "title": "Kempower streicht jede zehnte Stelle",
-      "text": "Der finnische Ladegerätehersteller Kempower hat seine im November angekündigten Verhandlungen zur Firmenumstrukturierung abgeschlossen. Als Ergebnis werden weltweit etwa 90 Stellen abgebaut, darunter 60 in Finnland. Das sind rund zehn Prozent der Mitarbeiterschaft."
+      "title": "Renault steigert Fertigung in Douai auf 1.130 Fahrzeuge pro Tag",
+      "text": "Thierry Charvet, Chief Industry, Quality and Supply Chain Officer der Renault Group, meldet auf LinkedIn, dass in den französischen Werken 20 Prozent mehr Elektroautos als 2025 produziert wurden – bei voller Auslastung. Allein im Werk Douai sind 2026 mehr als 200.000 Autos entstanden, so viele wie seit 2006 nicht mehr."
     },
     {
-      "title": "BMW drosselt Ladeleistung bei iX3 und iX5",
-      "text": "Bei den neuen Elektromodellen BMW iX3 und iX5 kann die Ladeleistung nach wiederholtem Schnellladen deutlich sinken, um die Batterie vor vorzeitiger Alterung zu schützen. Eine Verbraucherkanzlei hinterfragt nun, ob Käufer ausreichend über diese Einschränkungen informiert werden."
+      "title": "„Unser Geschäft ist ein People Business“ – Maximilian von Löbbecke von Renault Trucks",
+      "text": "2027 wird für Renault Trucks im Elektro-Bereich ein wichtiges Jahr. Die französische Marke bereitet den Auslieferungsstart ihrer zweiten E-Lkw-Generation vor. Deutschland-Chef Maximilian von Löbbecke erläutert im Interview, wo er die eigenen Stärken sieht, warum Diesel-Entwicklung wichtig bleibt – und inwiefern China den hiesigen Markt aufmischen k …"
     },
     {
-      "title": "„The Brick“ soll das Notladekabel überflüssig machen",
-      "text": "Mit „The Brick“ will Wentronic Solutions das Typ-2-Kabel aus dem Kofferraum auch an der Haushaltssteckdose nutzbar machen – und das Notladekabel überflüssig. Für die Serienfertigung der 850 Gramm leichten Ladeeinheit suchen die Braunschweiger noch einen Autohersteller als Partner. Einen V2L-Adapter liefern sie bereits an Volkswagen."
+      "title": "Janus Electric will Batterietausch-Korridor für Lkw in Australien bauen",
+      "text": "Janus Electric hat von der Australian Renewable Energy Agency (ARENA) eine bedingte Fördergenehmigung in Höhe von umgerechnet bis zu 15,6 Millionen Euro erhalten. Mit dem Geld will die Firma Australiens ersten E-Lkw-Korridor mit Batterietausch-Stationen zwischen Melbourne und Newcastle installieren."
     }
   ],
   "tech": [
     {
-      "title": "Europäische Raumfahrt: Zehn Milliarden Euro für europäische Raumkapseln",
-      "text": "Die Mitglieder der Esa beschließen, selbst Astronauten in den Orbit befördern zu wollen. Das wird aber noch dauern."
+      "title": "IRL-Livestreams: Wenn die Bloßstellung von Passanten zum Geschäftsmodell wird",
+      "text": "Auf der Twitchcon signalisieren Umhängebänder, wer nicht gefilmt werden will. Doch was hilft gegen ungewollte Aufnahmen auf der Straße? Ein Bericht von Lars Lubienetzki"
     },
     {
-      "title": "Legoland: Europas Dienste greifen Russland digital an",
-      "text": "Europäische Geheimdienste unterstützen die Ukraine offenbar weit umfangreicher als bislang bekannt. Unter dem Codenamen Legoland soll es auch um Sabotage gehen."
+      "title": "Dirty Wrap: Acht Jahre alte Root-Lücke im TLS-Modul des Linux-Kernels entdeckt",
+      "text": "Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich."
     },
     {
-      "title": "Northvolt-Pleite: Lyten will erst ein Rechenzentrum in Heide bauen",
-      "text": "Nach dem Aus für Northvolt soll Lyten die Baustelle bei Heide übernehmen. Vor Ort ist zunächst ein Rechenzentrum geplant - doch die Gemeinden erwarten mehr."
+      "title": "Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams",
+      "text": "Offenbar können sich Personen teils nicht mehr in Onedrive und Teams anmelden. Das soll nur europäische Kunden betreffen. ( Microsoft 365 , Microsoft )"
     }
   ],
   "local": [
     {
-      "title": "VW-Aufsichtsrat gibt grünes Licht für Audi-Werk in den USA",
-      "text": "Der VW-Aufsichtsrat hat dem Bau eines Audi-Werks in den USA zugestimmt. Auch um ein E-Auto in Neckarsulm könnte es gehen."
+      "title": "Beschäftigte der Brauerei Gold Ochsen in Ulm treten erstmals in den Warnstreik",
+      "text": "Erstmals ist bei der Brauerei Gold Ochsen in Ulm gestreikt worden. Der Grund: Zum ersten Mal in der Firmengeschichte soll es keine Tarifverhandlungen über Lohnerhöhungen geben."
     },
     {
-      "title": "Alternativmedizin: Warum manche Praxen keine Patienten mehr aufnehmen",
-      "text": "Mehrere alternativmedizinische Praxen in Heilbronn berichten von wachsendem Zulauf. Ein häufiger Grund sei die Unzufriedenheit mit der Schulmedizin. Ein Kassenarzt nimmt Stellung."
+      "title": "Gespickt mit Kameras und Sensoren - warum Volvo, Tesla und BYD ein heißes Eisen für die Bundeswehr sind",
+      "text": "Moderne Autos sind gespickt mit Kameras, Radar und Sensoren. Die Bundeswehr in Ulm befürchtet Missbrauch der Daten und verbannt bestimmte Privatfahrzeuge auf einen Spezialparkplatz."
     },
     {
-      "title": "Angriff auf Hund eines Spaziergängers: Hornisgrinde-Wolf soll abgeschossen werden",
-      "text": "Der Hornisgrinde-Wolf soll abgeschossen werden. Das hat die baden-württembergische Landwirtschaftsministerin Gentges bestätigt. Laut Ministerium hat der Wolf einen Hund angegriffen."
+      "title": "Fahrer reagiert zu spät: Schwertransporter bleibt an Autobahnbrücke der A6 hängen",
+      "text": "Ein Schwertransporter hat bei Neckarsulm für eine längere Sperrung der B27 gesorgt. Der Lkw blieb an einer Autobahnbrücke der A6 hängen und konnte zunächst nicht weiterfahren."
     },
     {
-      "title": "Dinkelacker und Radeberger gründen gemeinsame Brauerei",
-      "text": "Grünes Licht für die Stuttgarter Brauereien: Dinkelacker und Radeberger dürfen ihre Geschäfte zusammenführen. Das Kartellamt sieht trotz Krise keine Wettbewerbsprobleme."
+      "title": "Eine Perspektive für Neckarsulm auf Kosten von Zwickau? Das sagen Audi-Beschäftigte zur Diskussion",
+      "text": "Die Zukunftsperspektive für das Neckarsulmer Audi-Werk soll ein E-Modell sein. Im Raum steht der Q4, der aber eigentlich dem Zwickauer Werk zugesichert wurde."
     }
   ]
 }
