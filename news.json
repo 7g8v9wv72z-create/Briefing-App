@@ -1,74 +1,78 @@
 {
-  "generatedAt": "2026-12-23T11:44:09.704Z",
+  "generatedAt": "2026-12-24T11:49:25.062Z",
   "world": [
     {
-      "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
-      "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp."
+      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+      "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben."
     },
     {
-      "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
-      "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen."
+      "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
+      "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen."
     },
     {
-      "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
-      "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider."
+      "title": "Italien: Das Krippenspiel in der Höhlenstadt",
+      "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung."
     },
     {
-      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-      "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow."
+      "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
+      "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston."
     },
     {
-      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe."
+      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
+      "text": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt."
     },
     {
-      "title": "Lotterie \"El Gordo\" versetzt spanische Stadt in Freudentaumel",
-      "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich."
+      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
+      "text": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben."
     }
   ],
   "economy": [
     {
-      "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-      "text": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen."
+      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
+      "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage."
     },
     {
-      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war."
+      "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
+      "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss."
     },
     {
-      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-      "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen."
+      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
+      "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz."
     }
   ],
   "automotive": [
     {
-      "title": "Lange Lieferzeiten bei günstigen E-Autos: Fördertopf bis dahin leer?",
-      "text": "VW ID. Polo und Skoda Epiq sind beliebte Elektromodelle und dank E-Auto-Prämie noch attraktiver – theoretisch. Denn in der Praxis müssen Kunden laut Händlern mit über einem Jahr Lieferzeit rechnen. Der staatliche Fördertopf dürfte bis dahin allerdings leer sein. Der Verband der Internationalen Kraftfahrzeughersteller (VDIK) hat nachgerechnet."
+      "title": "Verne, Pony.ai und Uber planen Robotaxi-Angebot in Berlin",
+      "text": "Der kroatische Robotaxi-Anbieter Verne, der chinesische Spezialist für autonomes Fahren Pony.ai und der Fahrtenvermittler Uber wollen gemeinsam einen Robotaxi-Service in Berlin aufbauen. Erste nichtkommerzielle Testfahrten sind für das Frühjahr 2027 geplant. …"
     },
     {
-      "title": "Nio will ab 2028 auf 46er-Zellen von CATL umsteigen",
-      "text": "Nio hat vor, bei seinen Batterien auf zylindrische Batteriezellen der 46er-Serie zu wechseln und hat dazu mit CATL eine Vereinbarung unterzeichnet. Der chinesische Elektroautobauer plant, seine NMC-Akkus ab 2028 auf das neue Format umzustellen. Auch beim Batteriewechsel wollen beide Seiten enger kooperieren."
+      "title": "Deutschland gibt Teslas Fahrassistenzsystem frei",
+      "text": "Tesla darf sein erweitertes Fahrassistenzsystem „Tesla Assisted Driving“ (TAD) künftig auch in Deutschland anbieten. Das Bundesverkehrsministerium hat die in den Niederlanden erteilte Typgenehmigung anerkannt. Die Freischaltung soll in Kürze per Software-Update erfolgen."
     },
     {
-      "title": "Slate startet Produktion seines günstigen E-Pickups",
-      "text": "Das US-amerikanische Elektroauto-Startup Slate Auto hat mit der Produktion seines ersten Elektro-Pickups im Bundesstaat Indiana begonnen. Die ersten Fahrzeuge sollen noch vor Jahresende ausgeliefert werden. Der minimalistisch ausgestattete Slate Truck ist ab 24.950 US-Dollar erhältlich, umgerechnet sind das rund 23.350 Euro."
+      "title": "Österreich: Grünes Licht für 24/7-Nutzung von Ladesäulen auf Kundenparkplätzen",
+      "text": "In Österreich können Ladesäulen auf Kundenstellplätzen jetzt auch außerhalb der Geschäftszeiten Strom abgeben. Das macht eine Änderung der Gewerbeordnung möglich. Bisher waren solche Parkplätze außerhalb der Öffnungszeiten gesperrt. Allein in Wien betrifft dies fast 2.700 halböffentliche Ladepunkte."
     }
   ],
   "tech": [
     {
-      "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
-      "text": "Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen."
+      "title": "Marktwert stark gesunken: Trump-Kryptoprojekte verlieren 8,5 Milliarden US-Dollar",
+      "text": "Während die Krypto-Projekte der Trumps einen starken Marktwertverlust hinnehmen müssen, bleibt deren privates Vermögen geschont."
     },
     {
-      "title": "Bite Size Town angespielt: OpenAI lässt die KI bauen und uns zubeißen",
-      "text": "In zwei Wochen hat OpenAI mit GPT-Ada und Epic Games ein 3D-Spiel entwickelt. Wir haben uns durch die erstaunlich schöne Spielwelt gefressen. Ein Hands-on von Peter Steinlechner"
+      "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
+      "text": "Link als Wolf und Schwertkämpfe zu Pferd: Twilight Princess war vor 20 Jahren ein ungewöhnliches Zelda - und begeistert mich, trotz zähen Einstiegs, auch beim Wiederspielen. Von Sönke Siemens und Benedikt Plass-Fleßenkämper"
     },
     {
-      "title": "Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor möglichen Ausfällen",
-      "text": "All-inkl.com implementiert aufgrund der angespannten Cyberbedrohungslage neue Schutzmaßnahmen. Die Kundschaft muss mit Einschränkungen rechnen."
+      "title": "Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung",
+      "text": "Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt."
     }
   ],
   "local": [
+    {
+      "title": "Heidenheimer Fechtertage abgesagt: \"Ich bin etwas in Schockstarre\"",
+      "text": "Die Heidenheimer Fechtertage finden 2027 nicht auf der Ostalb, sondern in Rio de Janeiro statt. Ein Paukenschlag - vor allem für die Organisatoren in Heidenheim. Die Reaktionen."
+    },
     {
       "title": "Gewürgt bis zur Bewusstlosigkeit: Zwölfjähriger in Aalen bei \"Blackout Challenge\" verletzt",
       "text": "In Aalen ist ein Schüler bei einer so genannten Blackout Challenge verletzt worden. Diese Mutproben werden häufig durch Soziale Medien befeuert. Die Polizei warnt nach dem Vorfall."
@@ -80,10 +84,6 @@
     {
       "title": "Krach durch Radfahren? Radfahrer in Neu-Ulm müssen auf Brücke absteigen",
       "text": "Lärm geht im Verkehr vermeintlich vor allem von Autos und Lkw aus. Neu-Ulm hat ein anderes Problem: Hier sind Radfahrer zu laut. Daher wurde eine Brücke für sie gesperrt."
-    },
-    {
-      "title": "Supermond an Weihnachten am Himmel: Am 24. Dezember steht ein seltenes Naturschauspiel bevor",
-      "text": "An Heiligabend kann man einen Supermond beobachten. An einem 24. Dezember gab es das zuletzt vor über 200 Jahren. In Baden-Württemberg droht aber schlechte Sicht."
     }
   ]
 }
