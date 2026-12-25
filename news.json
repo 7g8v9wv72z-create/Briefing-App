@@ -1,32 +1,36 @@
 {
-  "generatedAt": "2026-12-24T11:49:25.062Z",
+  "generatedAt": "2026-12-25T11:42:59.817Z",
   "world": [
     {
-      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben."
+      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+      "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz."
     },
     {
-      "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-      "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen."
+      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
+      "text": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen."
     },
     {
-      "title": "Italien: Das Krippenspiel in der Höhlenstadt",
-      "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung."
+      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
+      "text": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe."
     },
     {
-      "title": "Sydney warnt vor ausufernden Weihnachtspartys am Strand",
-      "text": "In Australien treffen sich jedes Jahr Tausende Rucksacktouristen zu Weihnachten am Strand. Zurück bleiben Müllberge und Exkremente. Derart ausufernde Feiern wollen die Behörden in Sydney in diesem Jahr verhindern. Von Jennifer Johnston."
+      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
+      "text": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier."
     },
     {
-      "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
-      "text": "Mehr als 30 Bergleute wurden in Bolivien infolge einer Sturzflut in einer Goldmine eingeschlossen. Einsatzkräfte konnten bisher mindestens 25 Kumpel retten. Das Unglück wird auf die Auswirkungen von El Niño zurückgeführt."
+      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
+      "text": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm."
     },
     {
-      "title": "Präsidentschaftswahl in Frankreich vorverlegt",
-      "text": "Ursprünglich sollte die zweite Rund der Präsidentschaftswahl in Frankreich am 2. Mai stattfinden. Doch es gab Bedenken. Am Tag der Arbeit gibt es traditionell große Demonstrationen. Nun wurde ein neuer Termin bekanntgegeben."
+      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen."
     }
   ],
   "economy": [
+    {
+      "title": "Harry Potter kehrt zurück - diesmal als Serie",
+      "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden."
+    },
     {
       "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
       "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage."
@@ -34,13 +38,13 @@
     {
       "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
       "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss."
-    },
-    {
-      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "text": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz."
     }
   ],
   "automotive": [
+    {
+      "title": "20 E-Busse für Gdynia: Solaris erhält Zuschlag",
+      "text": "Gdyńska Komunikacja Miejska (GKM), das kommunale Verkehrsunternehmen der polnischen Stadt Gdynia, hat Solaris im Rahmen einer Ausschreibung als Lieferanten für 20 Elektrobusse ausgewählt. Die Auslieferung soll innerhalb eines Jahres nach Vertragsunterzeichnung abgeschlossen sein und ist für Ende 2027 geplant."
+    },
     {
       "title": "Verne, Pony.ai und Uber planen Robotaxi-Angebot in Berlin",
       "text": "Der kroatische Robotaxi-Anbieter Verne, der chinesische Spezialist für autonomes Fahren Pony.ai und der Fahrtenvermittler Uber wollen gemeinsam einen Robotaxi-Service in Berlin aufbauen. Erste nichtkommerzielle Testfahrten sind für das Frühjahr 2027 geplant. …"
@@ -48,27 +52,27 @@
     {
       "title": "Deutschland gibt Teslas Fahrassistenzsystem frei",
       "text": "Tesla darf sein erweitertes Fahrassistenzsystem „Tesla Assisted Driving“ (TAD) künftig auch in Deutschland anbieten. Das Bundesverkehrsministerium hat die in den Niederlanden erteilte Typgenehmigung anerkannt. Die Freischaltung soll in Kürze per Software-Update erfolgen."
-    },
-    {
-      "title": "Österreich: Grünes Licht für 24/7-Nutzung von Ladesäulen auf Kundenparkplätzen",
-      "text": "In Österreich können Ladesäulen auf Kundenstellplätzen jetzt auch außerhalb der Geschäftszeiten Strom abgeben. Das macht eine Änderung der Gewerbeordnung möglich. Bisher waren solche Parkplätze außerhalb der Öffnungszeiten gesperrt. Allein in Wien betrifft dies fast 2.700 halböffentliche Ladepunkte."
     }
   ],
   "tech": [
     {
-      "title": "Marktwert stark gesunken: Trump-Kryptoprojekte verlieren 8,5 Milliarden US-Dollar",
-      "text": "Während die Krypto-Projekte der Trumps einen starken Marktwertverlust hinnehmen müssen, bleibt deren privates Vermögen geschont."
+      "title": "Megalab München: Deutschlands Beitrag zu Intel-Technologie",
+      "text": "Aus der Halbleiterfabrik in Magdeburg ist nichts geworden. Dennoch ist Deutschland ein wichtiger Standort für Intel. Golem hat das Megalab München besucht. Ein Bericht von Johannes Hiltscher"
     },
     {
-      "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
-      "text": "Link als Wolf und Schwertkämpfe zu Pferd: Twilight Princess war vor 20 Jahren ein ungewöhnliches Zelda - und begeistert mich, trotz zähen Einstiegs, auch beim Wiederspielen. Von Sönke Siemens und Benedikt Plass-Fleßenkämper"
+      "title": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
+      "text": "Boris Cherny von Anthropic meint, das Programmieren könnte schon bald weniger Zeit kosten als die Beantwortung der Frage, was überhaupt gebaut werden soll."
     },
     {
-      "title": "Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung",
-      "text": "Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt."
+      "title": "PwC und Nvidia: Whiskey mit Jensen Huang bringt PwC-Chef Ärger ein",
+      "text": "Ein Auftritt von PwC-USA-Chef Griggs mit Nvidia-Gründer Huang wirft Fragen zur Unabhängigkeit der Abschlussprüfung auf."
     }
   ],
   "local": [
+    {
+      "title": "Vermisster 85-Jähriger aus Oedheim wurde tot gefunden",
+      "text": "Er war seit Mitte Dezember vermisst worden, jetzt gibt es Gewissheit: Ein Mann aus Oedheim wurde in Neckarsulm tot aufgefunden."
+    },
     {
       "title": "Heidenheimer Fechtertage abgesagt: \"Ich bin etwas in Schockstarre\"",
       "text": "Die Heidenheimer Fechtertage finden 2027 nicht auf der Ostalb, sondern in Rio de Janeiro statt. Ein Paukenschlag - vor allem für die Organisatoren in Heidenheim. Die Reaktionen."
@@ -80,10 +84,6 @@
     {
       "title": "Hobbyfußballer aus Hüttlingen lassen für einen Kalender die Hüllen fallen",
       "text": "Sex sells - auch in Hüttlingen im Ostalbkreis. Da haben Fußballer für einen guten Zweck fast alle Hüllen fallen lassen. Der Kalender mit den fast-nackt-Fotos ist ein Renner."
-    },
-    {
-      "title": "Krach durch Radfahren? Radfahrer in Neu-Ulm müssen auf Brücke absteigen",
-      "text": "Lärm geht im Verkehr vermeintlich vor allem von Autos und Lkw aus. Neu-Ulm hat ein anderes Problem: Hier sind Radfahrer zu laut. Daher wurde eine Brücke für sie gesperrt."
     }
   ]
 }
